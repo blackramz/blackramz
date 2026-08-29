@@ -1,16 +1,15 @@
-## Hi there 👋
+## Asaa Nmecha Ogbu
 
-<!--
-**blackramz/blackramz** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I build access businesses between Nigeria and China — companies that remove the barrier between someone and something that was previously out of reach.
 
-Here are some ideas to get you started:
+**[Zuvox](https://zuvox.co)** — PlayStation rental and membership in Abuja. Consoles delivered, set up and collected, from a weekend to twelve months. Next.js · Supabase · Paystack.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**[Nairate](https://nairate.com)** — Nigerian parallel exchange rate aggregation. The number that governs household and business decisions shouldn't have to be a rumour.
+
+**[360EVs](https://360evs.com)** — China-to-Australia electric vehicle and parts sourcing.
+
+Built and operated solo, with AI tooling and automation doing the work a team would otherwise do. Most of what I build is commercial, so it lives in private repositories — the sites above are the running product.
+
+Nigeria · China
+
+[zuvox.co](https://zuvox.co) · [LinkedIn](https://www.linkedin.com/in/asaaogbu)
