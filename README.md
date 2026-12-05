@@ -8,8 +8,8 @@ I build access businesses between Nigeria and China — companies that remove th
 
 **[360EVs](https://360evs.com)** — China-to-Australia electric vehicle and parts sourcing.
 
-Built and operated solo, with AI tooling and automation doing the work a team would otherwise do. Most of what I build is commercial, so it lives in private repositories — the sites above are the running product.
+Built and operated solo, with Grok and other AI tooling and automation doing the work a team would otherwise do. Most of what I build is commercial, so it lives in private repositories — the sites above are the running product.
 
 Nigeria · China
 
-[zuvox.co](https://zuvox.co) · [LinkedIn](https://www.linkedin.com/in/asaaogbu)
+[zuvox.co](https://zuvox.co) · [X](https://x.com/OGnetworkz) · [LinkedIn](https://www.linkedin.com/in/asaaogbu)
